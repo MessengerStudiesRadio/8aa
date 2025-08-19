@@ -1,0 +1,5 @@
+{
+  "name": "LA'SHIR Customizable MP3 Player",
+  "description": "A web-based, customizable MP3 player where admins can upload music and users can create and manage their own playlists. Features customizable branding for the login page and header.",
+  "requestFramePermissions": []
+}
